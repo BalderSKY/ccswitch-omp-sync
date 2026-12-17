@@ -20,7 +20,7 @@ CC Switch 库  →  ccswitch-omp-sync  →  ~/.omp/agent/models.yml  →  omp
 需要 Node.js ≥ 22.5（用到内置 `node:sqlite`）。
 
 ```bash
-git clone https://github.com/<you>/ccswitch-omp-sync.git
+git clone https://github.com/BalderSKY/ccswitch-omp-sync.git
 cd ccswitch-omp-sync
 node src/cli.mjs --print-config   # 先确认路径探测对不对
 node src/cli.mjs --dry-run        # 再看会改什么
